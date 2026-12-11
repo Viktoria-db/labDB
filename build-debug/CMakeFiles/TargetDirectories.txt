@@ -1,0 +1,3 @@
+/Users/viktoria/Desktop/lab1_morning_exercise/build-debug/CMakeFiles/lab1.dir
+/Users/viktoria/Desktop/lab1_morning_exercise/build-debug/CMakeFiles/edit_cache.dir
+/Users/viktoria/Desktop/lab1_morning_exercise/build-debug/CMakeFiles/rebuild_cache.dir
